@@ -2,7 +2,7 @@
 
 [English](README.md) | Deutsch
 
-Second Sight ist ein Modul von [Anima](https://github.com/Lukas-Kotsivos/anima), einem Rechenmodell des ganzen menschlichen Gehirns, das lokal läuft. Damit sieht Anima Programmfenster wie einen Chat, einen Browser oder ein Dokument so, wie ein Mensch mit AR-Brille sie sehen würde: als Fenster, die im Sehfeld schweben.
+Second Sight ist ein Modul von [Anima](https://github.com/Lukas-Kotsivos/anima), einem Rechenmodell des ganzen menschlichen Gehirns, das lokal läuft. Damit sieht und hört Anima Programmfenster wie einen Chat, einen Browser oder ein Dokument so, wie ein Mensch mit AR-Brille sie wahrnehmen würde: als Fenster, die im Sehfeld schweben.
 
 Private Forschung und Entwicklung, selbst finanziert. Es steht keine Firma und keine Einrichtung dahinter.
 
@@ -12,9 +12,12 @@ Second Sight arbeitet wie ein Netzhaut-Implantat. Es gibt den Inhalt eines Fenst
 
 - **Gesehen wie alles andere.** Die Fenster gehören zum Sehfeld. Sie haben einen Ort, eine Größe und eine Helligkeit, man kann sie ansehen, übersehen oder noch einmal lesen.
 - **Anima öffnet und schließt die Fenster selbst.** Die Entscheidung, ein Fenster zu öffnen, zu schließen oder zu verschieben, kommt aus den Planungsfeldern des Stirnhirns, wie eine Handbewegung, die ein Programm öffnet.
-- **Fenster bleiben stehen.** Das Bild folgt der Augenstellung. Wandert der Blick, bleibt ein Fenster an seinem Platz im Raum. Geschlossene Lider halten auch das Fensterlicht ab.
+- **Fenster hängen in der Welt, nicht am Auge.** Wandert Animas Blick, bleibt ein Fenster an seinem Platz im Raum. Anima muss also hinschauen, um zu lesen. Geschlossene Lider dämpfen auch das Fensterlicht.
+- **In der Mitte scharf, am Rand grob.** Die Netzhaut tastet das Bild ab wie beim Menschen: fein in der Blickmitte, grob zum Rand hin.
+- **Lesen Buchstabe für Buchstabe.** Ein ganzes Wort ist mit einem Blick nicht lesbar, weil sich die Buchstaben im Sehfeld drängen. Anima liest wie ein Mensch, Buchstabe für Buchstabe mit kleinen Blicksprüngen, und hat die Buchstaben am eigenen Auge gelernt.
+- **Ton am Innenohr.** Ton aus einem Fenster geht am Mikrofon vorbei direkt an die Haarzellen im Innenohr. Mehrere klingende Fenster mischen sich wie in einem echten Raum.
 - **Helligkeit zählt mit.** Fensterlicht erreicht auch die Zellen, die die Gesamthelligkeit messen und damit Pupille und innere Uhr stellen.
-- **Kamera später.** Ohne Kamera ist das Sehfeld bis auf die Fenster dunkel. Ist eine Kamera angeschlossen, füllt ihr Bild das Sehfeld und die Fenster liegen darüber.
+- **Kamera und Mikrofon später.** Heute sind Kamera und Mikrofon leere Steckplätze, Anima sieht und hört von der Welt also nur diese Fenster. Ist eine Kamera angeschlossen, füllt ihr Bild das Sehfeld und die Fenster liegen darüber.
 
 ## Warum so gebaut
 
@@ -22,7 +25,7 @@ Anima folgt einer Regel: Eingaben erreichen das Gehirn so, wie sie ein menschlic
 
 ## Stand
 
-Second Sight ist in Animas Gehirnnetz angelegt, die Leitungen sind geplant. Das Modul rechnet noch nicht und wird zusammen mit Animas Sehbahn gebaut. Der Fortschritt steht im [Anima-Repository](https://github.com/Lukas-Kotsivos/anima).
+Second Sight rechnet in Animas Gehirnnetz: Fenster lassen sich öffnen, schließen und verschieben, ihr Licht erreicht die Netzhaut und ihr Ton das Innenohr. Second Sight ist kein Nachbau eines Hirnteils, sondern ein Zugang von außen, wie ein Netzhaut-Implantat. Der Fortschritt steht im [Anima-Repository](https://github.com/Lukas-Kotsivos/anima).
 
 ## Verwandte Projekte
 
